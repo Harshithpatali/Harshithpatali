@@ -2,15 +2,11 @@
 
 <img src="assets/profile-banner.svg" alt="Harshith Devaraja — Data Science, Statistics and Decision Science" width="100%"/>
 
-</div>
-
-<div align="center">
-
 # Harshith Devaraja
 
-### Data Scientist · Statistical Modelling · Decision Science
+### Data Science · Statistical Modelling · Decision Science
 
-**Using statistics, experimentation and machine learning to support better decisions.**
+**I turn data into evidence, and evidence into better decisions.**
 
 <p>
   <a href="https://harshithpatali.github.io/harshith-portfolio/">Portfolio</a> ·
@@ -19,9 +15,7 @@
   <a href="https://github.com/Harshithpatali">GitHub</a>
 </p>
 
-<a href="https://github.com/Harshithpatali">
-  <img src="https://komarev.com/ghpvc/?username=Harshithpatali&label=Profile%20views&color=315a7d&style=flat" alt="Profile views"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=Harshithpatali&label=Profile%20views&color=16a36a&style=flat" alt="Profile views"/>
 
 </div>
 
@@ -29,55 +23,171 @@
 
 ## About
 
-I'm an M.Sc. Applied Mathematics & Computing graduate focused on **data science, statistical inference, experimentation and customer analytics**. I use Python and SQL to frame analytical questions, establish baselines, validate models and translate results into decision-ready evidence.
+I'm an M.Sc. Applied Mathematics & Computing graduate focused on **data science, statistical inference, experimentation and customer analytics**. I use Python and SQL to investigate business questions, build analytical workflows, evaluate models against meaningful baselines, and communicate what the evidence does—and does not—support.
 
-I enjoy the full process: framing a question, understanding the data, establishing a baseline, validating a model, interpreting the result, and delivering something people can actually use.
+My work spans causal inference, customer intelligence, retail forecasting, graph analytics and AI evaluation. I value sound validation, reproducibility and transparent reporting over impressive-looking metrics without context.
 
-My strongest areas of work are **statistical analysis, causal inference, customer intelligence, time-series forecasting and predictive modelling**. I also maintain selected applied-AI and signal-processing projects as supporting technical interests.
+## Proof of work
 
-## What I work on
+Selected projects with links to their code, documentation and live applications.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**Statistics & decision science**
+### 01 · Retail Demand & Inventory Optimization
 
-- Statistical inference and hypothesis testing
-- A/B testing and experimental design
-- Causal inference and uplift modelling
-- Cohort and survival analysis
-- SQL analytics and customer metrics
+<a href="https://github.com/Harshithpatali/retail-demand-inventory-optimization"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Source code"/></a>
+<a href="https://retail-demand-inventory-optimization-v1.streamlit.app/"><img src="https://img.shields.io/badge/Explore-Live%20Dashboard-16a36a?style=flat-square&logo=streamlit&logoColor=white" alt="Live dashboard"/></a>
 
-</td>
-<td width="33%" valign="top">
+**Forecasting connected to inventory decisions.**
 
-**Machine learning**
+- Full-population analysis across **30,490 item-store series**.
+- 28-day global LightGBM forecast and time-aware feature engineering.
+- Forecast uncertainty diagnostics and replenishment simulation.
+- Full-population test WAPE: **72.50%**, compared with **86.27%** for the seasonal-naive baseline.
 
-- Predictive modeling
-- Graph learning and anomaly detection
-- Time-series forecasting
-- Feature engineering
-- Model explainability and evaluation
+<sub>Separate 200-series benchmark and inventory experiments use a different evaluation population. Simulated savings are not realised retailer outcomes.</sub>
+
+**Stack:** Python · LightGBM · XGBoost · FastAPI · Streamlit · Supabase · Cloudflare R2
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-**Analytics & delivery**
+### 02 · Causal Uplift Modelling
 
-- Python analytics and visualization
-- Reproducible modelling workflows
-- FastAPI and Streamlit applications
-- MLflow and model evaluation
-- Docker and CI/CD
+<a href="https://github.com/Harshithpatali/causal-uplift-marketing-optimization"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Source code"/></a>
+
+**Which customers respond because of a treatment?**
+
+- Analysis of the **64,000-customer Hillstrom randomized email experiment**.
+- Average treatment effects and heterogeneous treatment-effect ranking.
+- T-Learner and class-transformation approaches.
+- Held-out Qini, AUUC and uplift-at-depth evaluation.
+
+**Reported best AUUC:** 0.002054  
+**Reported best Qini:** 0.004129
+
+<sub>These are evaluation-sample ranking metrics. Current evidence does not establish that model targeting beats emailing everyone or proves campaign profitability.</sub>
+
+**Stack:** Python · Pandas · LightGBM · Causal Inference · Statistical Evaluation
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 · Brazilian E-Commerce Intelligence
+
+<a href="https://github.com/Harshithpatali/brazilian-ecommerce-data-science"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Source code"/></a>
+<a href="https://olist-ecommerce-ds.streamlit.app/"><img src="https://img.shields.io/badge/Explore-Live%20Dashboard-16a36a?style=flat-square&logo=streamlit&logoColor=white" alt="Live dashboard"/></a>
+
+**SQL-first marketplace and customer analytics.**
+
+- Relational data modelling and analytical SQL.
+- RFM segmentation, cohorts, retention and customer value.
+- Kaplan–Meier time-to-second-purchase analysis.
+- Churn modelling with temporal evaluation and baseline comparisons.
+
+<sub>The documented current churn model did not beat the lifetime-frequency baseline on the untouched holdout. The project reports this result transparently.</sub>
+
+**Stack:** Python · PostgreSQL · SQL · PySpark · Hadoop · scikit-learn · MLflow
+
+</td>
+<td width="50%" valign="top">
+
+### 04 · Customer Intelligence & Graph Analytics
+
+<a href="https://github.com/Harshithpatali/Graph-anomaly-supervised-neural-prediction"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Source code"/></a>
+<a href="https://graph-anomaly-supervised-neural-prediction-v1.streamlit.app/"><img src="https://img.shields.io/badge/Explore-Live%20Dashboard-16a36a?style=flat-square&logo=streamlit&logoColor=white" alt="Live dashboard"/></a>
+
+**Investigating behaviour, segments and entity relationships.**
+
+- Customer behavioural profiles and unsupervised segmentation.
+- Isolation Forest and Local Outlier Factor anomaly ranking.
+- User–device–IP network exploration and community structure.
+- Customer 360 investigation with supporting behavioural evidence.
+
+<sub>Risk scores are cohort-relative heuristics, not calibrated fraud probabilities. Anomaly rankings are investigation aids, not proof of wrongdoing.</sub>
+
+**Stack:** Python · scikit-learn · NetworkX · Pandas · Plotly · Streamlit
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 05 · LLM Reliability & Evaluation Platform
+
+<a href="https://github.com/Harshithpatali/llm-evaluation-platform"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Source code"/></a>
+<a href="https://llm-evaluation-platform-q.streamlit.app/"><img src="https://img.shields.io/badge/Explore-Live%20Dashboard-16a36a?style=flat-square&logo=streamlit&logoColor=white" alt="Live dashboard"/></a>
+<a href="https://llm-evaluation-platform-1.onrender.com/docs"><img src="https://img.shields.io/badge/API-Docs-009688?style=flat-square&logo=fastapi&logoColor=white" alt="API documentation"/></a>
+
+**Monitoring quality and reliability in LLM applications.**
+
+- Asynchronous evaluation using FastAPI and Celery.
+- Evaluation telemetry and historical reliability monitoring.
+- Drift analysis with KS tests and Wasserstein distance.
+- Dashboard for latency, evaluation scores and distribution changes.
+
+**Stack:** Python · FastAPI · Celery · Redis · SciPy · Streamlit
+
+</td>
+<td width="50%" valign="top">
+
+### 06 · Enterprise ML Platform
+
+<a href="https://github.com/Harshithpatali/enterprise-ml-platform"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="Source code"/></a>
+<a href="https://enterprise-ml-platform.onrender.com"><img src="https://img.shields.io/badge/API-Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="API"/></a>
+
+**From distributed data processing to model serving.**
+
+- Hadoop HDFS and PySpark data processing.
+- Temporal customer features and leakage-aware target construction.
+- XGBoost model serving and SHAP explanations.
+- FastAPI service and Streamlit dashboard.
+
+**Stack:** Python · Hadoop · PySpark · XGBoost · SHAP · FastAPI · Docker
 
 </td>
 </tr>
 </table>
 
-## Technology stack
+## Evidence snapshot
 
-The tools I use across analytics, modeling, AI development, and deployment.
+The figures below are linked to the project reports that define their dataset, evaluation split and limitations.
+
+| Project | Evidence | Context |
+|---|---:|---|
+| Retail forecasting | 30,490 series | Full M5 item-store population |
+| Retail forecasting | 72.50% WAPE | Test result; seasonal-naive baseline 86.27% |
+| Causal uplift | 64,000 customers | Hillstrom randomized experiment |
+| Causal uplift | 0.002054 AUUC | Best reported held-out comparison |
+| Customer graph analytics | 50,000 transaction cap | Bounded graph construction in current workflow |
+
+## How I work
+
+<div align="center">
+
+```text
+FRAME THE QUESTION
+       ↓
+UNDERSTAND AND VALIDATE THE DATA
+       ↓
+EXPLORE AND ESTABLISH BASELINES
+       ↓
+MODEL WITH A SUITABLE VALIDATION DESIGN
+       ↓
+INTERPRET UNCERTAINTY AND LIMITATIONS
+       ↓
+DELIVER, DOCUMENT AND MONITOR
+```
+
+</div>
+
+I aim to make every project inspectable: clear problem framing, reproducible steps, meaningful baselines, documented metrics, and honest limitations.
+
+## Technical toolkit
 
 <div align="center">
 
@@ -89,168 +199,67 @@ The tools I use across analytics, modeling, AI development, and deployment.
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=8" alt="PyTorch, TensorFlow, scikit-learn and OpenCV"/>
 
-**Web, APIs & visualization**
+**APIs, apps & visualization**
 
 <img src="https://skillicons.dev/icons?i=fastapi,flask,streamlit,html,css&perline=8" alt="FastAPI, Flask, Streamlit, HTML and CSS"/>
 
 **Engineering & cloud**
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,gcp,firebase&perline=8" alt="Docker, Kubernetes, Git, GitHub, GitHub Actions, Google Cloud and Firebase"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,gcp,firebase&perline=8" alt="Docker, Kubernetes, Git, GitHub Actions, GCP and Firebase"/>
 
 </div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/>
   <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
   <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/>
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow"/>
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face Transformers"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis"/>
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/>
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Transformers"/>
 </p>
 
----
-
-## Featured projects
-
-Four flagship projects across statistical decision science, customer analytics, causal modelling and forecasting. Each README documents methodology, evaluation evidence and limitations.
-
-### 01 · Causal Uplift Modelling for Email Marketing
-
-**Randomized experiment → heterogeneous treatment effects → targeting policy evaluation**
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Harshithpatali/causal-uplift-marketing-optimization)
-
-- 64,000-customer Hillstrom randomized email experiment.
-- ATE analysis and T-Learner / class-transformation uplift models.
-- Held-out Qini, AUUC and uplift-at-depth evaluation.
-- Best reported AUUC 0.002054 and Qini 0.004129.
-
-**Stack:** Python · Pandas · LightGBM · Causal inference · Statistical evaluation
-
-<sub>Policy estimates are evaluation-sample results, not guaranteed future campaign outcomes; the dataset does not include campaign costs for net-profit measurement.</sub>
-
-### 02 · Customer Intelligence & Graph Anomaly Research
-
-**Customer behaviour, segmentation, anomaly investigation, and entity networks**
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Harshithpatali/Graph-anomaly-supervised-neural-prediction) [![Live app](https://img.shields.io/badge/Live-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://graph-anomaly-supervised-neural-prediction-v1.streamlit.app/)
-
-- Customer-level behavioural profiles and unsupervised segmentation.
-- Isolation Forest and Local Outlier Factor anomaly ranking.
-- User–device–IP graph exploration, connectivity measures, and communities.
-- Customer 360 investigation with supporting behavioural evidence.
-
-**Stack:** Python · Pandas · scikit-learn · NetworkX · Plotly · Streamlit
-
-<sub>Research note: behavioural-risk scores are cohort-relative heuristics, not calibrated fraud probabilities. Anomaly rankings are investigation aids, not proof of wrongdoing.</sub>
-
-### 03 · Brazilian E-Commerce Intelligence
-
-**SQL-first marketplace analytics and customer decision science**
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Harshithpatali/brazilian-ecommerce-data-science) [![Live app](https://img.shields.io/badge/Live-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://olist-ecommerce-ds.streamlit.app/)
-
-- Relational data modeling and analytical SQL transformations.
-- RFM segmentation, customer value, cohorts, and retention analysis.
-- Kaplan–Meier time-to-second-purchase analysis with right-censoring.
-- Point-in-time churn research and baseline comparisons.
-- Campaign scenario simulator linking assumptions to contribution economics.
-
-**Stack:** Python · PostgreSQL · SQL · scikit-learn · MLflow · Streamlit
-
-<sub>Model transparency: the documented current churn model did not outperform the lifetime-frequency baseline on the untouched holdout. The repository reports this limitation rather than overstating predictive performance.</sub>
-
-### 04 · Retail Demand Forecasting & Inventory Optimization
-
-**Forecasting connected to inventory cost and service-level decisions**
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Harshithpatali/retail-demand-inventory-optimization) [![Dashboard](https://img.shields.io/badge/Live-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://retail-demand-inventory-optimization-v1.streamlit.app/) [![API](https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://retail-demand-inventory-optimization.onrender.com/)
-
-- Naive, seasonal-naive, and moving-average baselines compared with XGBoost and LightGBM.
-- Chronological validation and out-of-sample uncertainty estimation.
-- Periodic-review inventory policy and simulation.
-- Business evaluation through holding, ordering, and stockout costs.
-
-**Documented validation result:** XGBoost WAPE 0.2808 versus 0.6873 for the naive baseline on the 200-series modeling subset.
-
-**Stack:** Python · Pandas · XGBoost · LightGBM · FastAPI · Streamlit
-
-### 05 · Bayesian Sequential Experimentation
-
-**Sequential evidence and Bayesian experiment analysis**
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Harshithpatali/bayesian-sequential-experimentation)
-
-Exploring Bayesian experimentation, sequential decision-making, and how uncertainty changes as observations accumulate.
-
-### 06 · LLM Reliability & Evaluation Platform
-
-**Evaluation telemetry, asynchronous processing, and statistical drift monitoring**
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Harshithpatali/llm-evaluation-platform) [![Dashboard](https://img.shields.io/badge/Live-Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://llm-evaluation-platform-q.streamlit.app/) [![API docs](https://img.shields.io/badge/API-Docs-009688?style=flat-square&logo=fastapi&logoColor=white)](https://llm-evaluation-platform-1.onrender.com/docs)
-
-- Asynchronous evaluation with FastAPI, Celery, and Redis.
-- Distribution monitoring using Kolmogorov–Smirnov tests and Wasserstein distance.
-- Evaluation history, latency, and reliability dashboards.
-
-**Stack:** Python · FastAPI · Celery · Redis · SciPy · Streamlit
-
-### 07 · Enterprise ML Platform
-
-**Distributed data processing through model serving**
-
-[![Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=flat-square&logo=github)](https://github.com/Harshithpatali/enterprise-ml-platform) [![API](https://img.shields.io/badge/API-Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://enterprise-ml-platform.onrender.com)
-
-- Hadoop HDFS and PySpark medallion-style data processing.
-- Temporal customer features and leakage-aware target construction.
-- XGBoost model serving and SHAP explanations.
-- FastAPI service and Streamlit dashboard.
-
-**Stack:** Python · Hadoop · PySpark · XGBoost · SHAP · FastAPI · Docker
-
-### 08 · Wavelet & Signal Intelligence
-
-**Signal processing, mathematical representations, and machine learning**
-
-[Wavelet experiments](https://github.com/Harshithpatali/Wavelets) · [ECG project](https://github.com/Harshithpatali/Haar_ECG) · [Wavelet/deepfake research](https://github.com/Harshithpatali/deepfake-noise-wavelet-ml)
-
-Exploring wavelet representations, signal analysis, and medical-signal classification. A research direction I am particularly interested in is **wavelet-based attention for Transformers**: investigating whether multi-scale frequency and time-frequency representations can provide useful inductive bias for attention mechanisms.
-
----
-
-## My approach
+## GitHub activity
 
 <div align="center">
 
-```text
-   FRAME THE PROBLEM
-          ↓
-   UNDERSTAND THE DATA
-          ↓
-   EXPLORE & ESTABLISH BASELINES
-          ↓
-   MODEL & VALIDATE
-          ↓
-   INTERPRET THE EVIDENCE
-          ↓
-   DEPLOY & MONITOR
-```
+<a href="https://github.com/Harshithpatali">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Harshithpatali&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub profile statistics"/>
+</a>
+<a href="https://github.com/Harshithpatali">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshithpatali&layout=compact&hide_border=true&theme=transparent" alt="Most used languages"/>
+</a>
+
+<a href="https://streak-stats.demolab.com?user=Harshithpatali&theme=transparent&hide_border=true">
+  <img src="https://streak-stats.demolab.com?user=Harshithpatali&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
+</a>
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img src="https://github-profile-trophy.vercel.app/?username=Harshithpatali&theme=flat&no-frame=true&margin-w=8&row=1" alt="GitHub profile trophies"/>
+</a>
 
 </div>
 
-I value appropriate validation design, reproducibility, strong baselines, clear assumptions, and honest reporting. A useful model is not simply one with a high score — it is one whose performance and limitations are understood.
+<sub>These cards are generated by third-party services and may be temporarily unavailable or rate-limited. They are not manually reported performance claims.</sub>
 
-## Education
+## Beyond the featured projects
+
+- [Bayesian Sequential Experimentation](https://github.com/Harshithpatali/bayesian-sequential-experimentation)
+- [Wavelet experiments](https://github.com/Harshithpatali/Wavelets)
+- [ECG signal analysis](https://github.com/Harshithpatali/Haar_ECG)
+- [Deepfake noise and wavelet ML](https://github.com/Harshithpatali/deepfake-noise-wavelet-ml)
+- [Causal experimentation platform](https://github.com/Harshithpatali/causal_experimentation_platform)
+
+## Experience & education
+
+**LLM Analyst — Innodata**  
+Evaluated AI/LLM responses, applying structured quality assessment and review criteria.
 
 **M.Sc. Applied Mathematics & Computing**  
 Manipal Academy of Higher Education
 
-**Selected certifications & learning**
-
+**Selected certifications**
 - IBM Machine Learning
 - IBM Data Science Professional Certificate
 - IBM Generative AI Engineering
@@ -259,7 +268,7 @@ Manipal Academy of Higher Education
 
 ## Let's connect
 
-I'm open to **Data Scientist, Decision Science, Experimentation Analyst and Customer Analytics** opportunities, especially roles where statistical reasoning and machine learning support real business decisions.
+I'm interested in **Data Scientist, Decision Science, Experimentation Analyst, Customer Analytics and Applied ML** opportunities.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/harshith-devaraja-087ba0228"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
